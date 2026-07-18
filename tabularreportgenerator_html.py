@@ -13,13 +13,16 @@
 # limitations under the License.
 from pathlib import Path
 
-from jinja2 import Environment, FileSystemLoader, Template
+from jinja2 import Environment, FileSystemLoader, Template, select_autoescape
 
 from tabularreportgenerator_types import Report
 
 
 def load_template(path: Path) -> Template:
-    env = Environment(loader=FileSystemLoader(path.parent))
+    env = Environment(
+        loader=FileSystemLoader(path.parent),
+        autoescape=select_autoescape(default=True),
+    )
     template = env.get_template(path.name)
 
     return template
