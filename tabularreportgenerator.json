@@ -15,7 +15,7 @@
             "name": "Daniel Federschmidt"
         }
     ],
-    "license": "Copyright (c) Splunk Community, 2022-2025",
+    "license": "Copyright (c) Splunk Community, 2022-2026",
     "app_version": "1.0.3",
     "utctime_updated": "2025-04-28T20:38:01.192898Z",
     "package_name": "phantom_tabularreportgenerator",
@@ -143,7 +143,7 @@
             },
             {
                 "module": "typing_extensions",
-                "input_file": "wheels/py3/typing_extensions-4.13.2-py3-none-any.whl"
+                "input_file": "wheels/py3/typing_extensions-4.16.0-py3-none-any.whl"
             }
         ]
     },
@@ -155,7 +155,7 @@
             },
             {
                 "module": "typing_extensions",
-                "input_file": "wheels/py3/typing_extensions-4.13.2-py3-none-any.whl"
+                "input_file": "wheels/py3/typing_extensions-4.16.0-py3-none-any.whl"
             }
         ]
     }

@@ -1,9 +1,9 @@
 # Tabular Report Generator
 
-Publisher: Splunk Community \
-Connector Version: 1.0.3 \
-Product Vendor: Splunk Community \
-Product Name: SOAR \
+Publisher: Splunk Community <br>
+Connector Version: 1.0.3 <br>
+Product Vendor: Splunk Community <br>
+Product Name: SOAR <br>
 Minimum Product Version: 5.2.0
 
 This app (TRG) provides actions to generate a tabular report that can be sent via email or stored as HTML to vault
@@ -18,14 +18,14 @@ VARIABLE | REQUIRED | TYPE | DESCRIPTION
 
 ### Supported Actions
 
-[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration \
+[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration <br>
 [generate report email](#action-generate-report-email) - Generate raw email output containing the report
 
 ## action: 'test connectivity'
 
 Validate the asset configuration for connectivity using supplied configuration
 
-Type: **test** \
+Type: **test** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -40,7 +40,7 @@ No Output
 
 Generate raw email output containing the report
 
-Type: **generic** \
+Type: **generic** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -71,7 +71,7 @@ ______________________________________________________________________
 
 Auto-generated Splunk SOAR Connector documentation.
 
-Copyright 2025 Splunk Inc.
+Copyright 2026 Splunk Inc.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
