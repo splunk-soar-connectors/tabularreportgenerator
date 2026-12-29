@@ -57,7 +57,9 @@ class TabularReportGeneratorConnector(BaseConnector):
                 get_custom_list(self, self._image_list)
             except Exception as err:
                 self.save_progress("Test Connectivity Failed")
-                return action_result.set_status(phantom.APP_ERROR, f"Could not find custom list: {err}")
+                return action_result.set_status(
+                    phantom.APP_ERROR, f"Could not find custom list: {err}"
+                )
 
         self.save_progress("Test Connectivity Passed")
         return action_result.set_status(phantom.APP_SUCCESS)
@@ -73,12 +75,17 @@ class TabularReportGeneratorConnector(BaseConnector):
         try:
             report_json = json.loads(param["report_json"])
         except ValueError as err:
-            return action_result.set_status(phantom.APP_ERROR, f"Please provide valid JSON as report_json: {err}")
+            return action_result.set_status(
+                phantom.APP_ERROR, f"Please provide valid JSON as report_json: {err}"
+            )
 
         try:
             report = Report(**report_json)
         except ValidationError as err:
-            return action_result.set_status(phantom.APP_ERROR, f"Please provide a valid report specification as report_json: {err}")
+            return action_result.set_status(
+                phantom.APP_ERROR,
+                f"Please provide a valid report specification as report_json: {err}",
+            )
 
         templates_dir = Path(__file__).parent.resolve() / "templates"
         report_template = templates_dir / Path("report.j2")
@@ -86,7 +93,9 @@ class TabularReportGeneratorConnector(BaseConnector):
         report_html = make_html(report, report_template)
 
         try:
-            report_rawmail = make_email(self, report, report_html, from_email, to_email, subject, self._image_list)
+            report_rawmail = make_email(
+                self, report, report_html, from_email, to_email, subject, self._image_list
+            )
         except Exception as err:
             msg = f"Email generation failed: {err}"
             self.error_print(msg)

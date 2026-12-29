@@ -27,7 +27,9 @@ def load_image_dict(connector, image_list_name):
     return image_dict
 
 
-def make_email(connector, report, report_html, from_email, to_email, subject, image_list_name=None) -> str:
+def make_email(
+    connector, report, report_html, from_email, to_email, subject, image_list_name=None
+) -> str:
     IMAGE_DICT = None
 
     msg_mixed = MIMEMultipart("mixed")
@@ -41,7 +43,9 @@ def make_email(connector, report, report_html, from_email, to_email, subject, im
     for row in report.rows:
         if row.type == "image_row":
             if image_list_name is None:
-                raise Exception("No image list was configured but an image block was passed in the report specification")
+                raise Exception(
+                    "No image list was configured but an image block was passed in the report specification"
+                )
 
             if IMAGE_DICT is None:
                 IMAGE_DICT = load_image_dict(connector, image_list_name)
@@ -50,7 +54,9 @@ def make_email(connector, report, report_html, from_email, to_email, subject, im
             image_name = row.cid
             image_contents = IMAGE_DICT.get(image_name)
             if image_contents is None:
-                raise Exception("Image referenced in report specification was not found in the configured image list")
+                raise Exception(
+                    "Image referenced in report specification was not found in the configured image list"
+                )
 
             attachment_part.set_payload(image_contents)
             attachment_part.add_header("Content-Transfer-Encoding", "base64")
