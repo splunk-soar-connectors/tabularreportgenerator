@@ -4,7 +4,7 @@ Publisher: Splunk Community <br>
 Connector Version: 1.0.5 <br>
 Product Vendor: Splunk Community <br>
 Product Name: SOAR <br>
-Minimum Product Version: 5.2.0
+Minimum Product Version: 7.0.0
 
 This app (TRG) provides actions to generate a tabular report that can be sent via email or stored as HTML to vault
 
