@@ -16,8 +16,8 @@
         }
     ],
     "license": "Copyright (c) Splunk Community, 2022-2026",
-    "app_version": "1.0.5",
-    "utctime_updated": "2026-12-30T05:46:32.332823Z",
+    "app_version": "1.1.0",
+    "utctime_updated": "2026-12-30T17:42:03.740317Z",
     "package_name": "phantom_tabularreportgenerator",
     "main_module": "tabularreportgenerator_connector.py",
     "min_phantom_version": "7.0.0",
