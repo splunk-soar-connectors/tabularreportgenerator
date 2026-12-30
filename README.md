@@ -1,7 +1,7 @@
 # Tabular Report Generator
 
 Publisher: Splunk Community <br>
-Connector Version: 1.0.4 <br>
+Connector Version: 1.0.5 <br>
 Product Vendor: Splunk Community <br>
 Product Name: SOAR <br>
 Minimum Product Version: 5.2.0
