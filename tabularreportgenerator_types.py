@@ -12,8 +12,6 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 import abc
-
-# from typing_extensions import Protocol
 from typing import Union
 
 from pydantic import BaseModel, Field

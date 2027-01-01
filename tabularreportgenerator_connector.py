@@ -103,8 +103,6 @@ class TabularReportGeneratorConnector(BaseConnector):
 
         action_result.add_data(report_rawmail)
 
-        # summary = action_result.update_summary({})
-
         return action_result.set_status(phantom.APP_SUCCESS)
 
     def handle_action(self, param):
